@@ -1,0 +1,21 @@
+{
+  "checkpoint": "6b281519f6b9789e770080df910503318b272599",
+  "system": "macOS arm64",
+  "source": "git bundle",
+  "dependencies": "fresh pinned owner files, cached npm and existing native tools",
+  "tree": "be916875cdacea35719a193863bdff36852056bf3f6881502b38a59e78a30ace",
+  "commands": [
+    "npm ci --offline",
+    "npm run build",
+    "npm test",
+    "python -m pytest -q",
+    "uv build",
+    "python tools/workflow.py",
+    "lex-4i run",
+    "lex-studio compose"
+  ],
+  "logDigest": "1420d9345001cf7ee525fff34350940c2dba4ca299b3fe7f4531f90a9ee65b8e",
+  "memoSha256": "263b5704ac8fd881a7b6976495ae38b53bcdc856c144f9d2b021a7a8a1fbbe45",
+  "physicalAcceptance": false,
+  "productionQualified": false
+}

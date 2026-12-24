@@ -1,6 +1,6 @@
 {
   "procedure": "EIL-FUNCTIONAL-INTEGRITY-001",
-  "at": "2026-12-24T23:21:24.946Z",
+  "at": "2026-12-24T23:27:36.039Z",
   "rows": [
     {
       "id": "LEX-01",
@@ -59,7 +59,7 @@
       "simulation": "Synthetic records only. No external action or real client data.",
       "remaining": "The original eight tests cover the structured Markdown path.",
       "digests": [
-        "56fc4b6973462e36007db11c766b1b9d4b151d63bc35ed3c391b5776540ad5c2",
+        "58db5536135e8f7da64b8d45bccbf5048c950e22067681f48ad607e39a4c53c4",
         "245b7c46402e4f9c394243b62fa8f7da5f63b10527a21e65589c4e5af0c090f1"
       ]
     },
@@ -124,7 +124,7 @@
       "remaining": "Historical binaries differ. No PyMuPDF distribution.",
       "digests": [
         "6d7bff324a6507e9891892a54d851ca49dcc83c4f48998833175e32086d2d979",
-        "2ea9405a4938863aec89d7b8d5c9e24fd8dc0068855abfdcfca436c6787cab5a"
+        "d2e39f7d8f681edd5284b8b962e089bd64d106ef0ffd2258780c64c219027a88"
       ]
     },
     {
@@ -449,7 +449,7 @@
       "remaining": "160 pages of synthetic pagination data. Complex multi-volume exhibits pending.",
       "digests": [
         "6ddd061c2c4526b2c101ad2a1a2da27da45d32ade5929af56d76f4fadd0daff2",
-        "2ea9405a4938863aec89d7b8d5c9e24fd8dc0068855abfdcfca436c6787cab5a"
+        "d2e39f7d8f681edd5284b8b962e089bd64d106ef0ffd2258780c64c219027a88"
       ]
     },
     {
@@ -618,7 +618,7 @@
       "simulation": "Synthetic records only. No external action or real client data.",
       "remaining": "Synthetic paths tested independently. No blind third-party corpus or combined all-feature clearance.",
       "digests": [
-        "2ea9405a4938863aec89d7b8d5c9e24fd8dc0068855abfdcfca436c6787cab5a",
+        "d2e39f7d8f681edd5284b8b962e089bd64d106ef0ffd2258780c64c219027a88",
         "0ac8a2c7be7ab4977e7fa29e7c6c807aac020b1d0f9cfa65ac8f922bb6e3ea5c"
       ]
     },
@@ -678,7 +678,7 @@
       "remaining": "Mac process samples only. Child-process and workload ceilings unqualified.",
       "digests": [
         "0928611b54f9d0bf6521726c6de2296be6d00b12e0ba3a6ab45cec2294346ba2",
-        "2ea9405a4938863aec89d7b8d5c9e24fd8dc0068855abfdcfca436c6787cab5a"
+        "d2e39f7d8f681edd5284b8b962e089bd64d106ef0ffd2258780c64c219027a88"
       ]
     },
     {
@@ -726,8 +726,8 @@
   "receipts": {
     "browser": {
       "passed": true,
-      "sha256": "44ff9e38349c4fe43fcc33835175213f4c60c2c872eea6d114fea2855402f41d",
-      "ms": 3399,
+      "sha256": "7a490c848fbcafe94c8e2f0916610336eed521d7f08cc9ed4fe0f196838d1ba1",
+      "ms": 5323,
       "markers": [
         "PASS browser workspace",
         "Unknown scan"
@@ -735,8 +735,8 @@
     },
     "host": {
       "passed": true,
-      "sha256": "140b8e8aa7da56faa1c636035d82c1f4ca98d3a85ec40e8cfbd61f19ba49f759",
-      "ms": 21919,
+      "sha256": "58833e85e34c2df15d65e4a0b23ebca47083ecdb65f141b5c74eb29bb01e5a2e",
+      "ms": 22162,
       "markers": [
         "PASS synthetic publication",
         "dossier 160",
@@ -758,7 +758,7 @@
             "246bf00f5ef83a1f3643e79e9983fc425ab40437ad2397753cada18073668c18"
           ],
           "visual": "human acceptance outstanding",
-          "at": "2026-12-24T23:20:37.474459+00:00"
+          "at": "2026-12-24T23:26:44.495648+00:00"
         },
         "pleading": {
           "sha256": "e857a9ef863c59ab441e0f08bcde26c509e12fea8e2c3de881a611d29b24ffbc",
@@ -774,7 +774,7 @@
             "e21b4fcf7ae1b025dfadb2136d42e876c0c19442c711a7ca73d579254a2af8fe"
           ],
           "visual": "human acceptance outstanding",
-          "at": "2026-12-24T23:20:37.621556+00:00"
+          "at": "2026-12-24T23:26:44.636964+00:00"
         },
         "MC-025": {
           "sha256": "680febfb5f78660e53e8fffe5af34fef622fcd8932a2976fb41e256fa601e561",
@@ -795,7 +795,7 @@
             "246bf00f5ef83a1f3643e79e9983fc425ab40437ad2397753cada18073668c18"
           ],
           "visual": "human acceptance outstanding",
-          "at": "2026-12-24T23:20:38.091722+00:00"
+          "at": "2026-12-24T23:26:45.120171+00:00"
         },
         "RCI-1": {
           "sha256": "3c39bb44c1d91fe05ad31285e52389e6d93aed6898a5b2a2c0d4632fb0e3066a",
@@ -842,7 +842,7 @@
             "246bf00f5ef83a1f3643e79e9983fc425ab40437ad2397753cada18073668c18"
           ],
           "visual": "human acceptance outstanding",
-          "at": "2026-12-24T23:20:44.112071+00:00"
+          "at": "2026-12-24T23:26:50.942790+00:00"
         },
         "sanitation": {
           "sha256": "8e4dd939d6e00b37c791a30f9253a142ed492d2cf6ed2fc663319935ddcbc168",
@@ -850,7 +850,7 @@
           "review": "compare all approved regions visually"
         },
         "secondary": {
-          "sha256": "0f0a11988b4094885dad70649c67fd4584f2f2cb6769c9c08d7455034e9b70dc",
+          "sha256": "710cca6944510668aa41ed81fbd9ac810e8b2fb5b4678dbea85ff87e7d5c457c",
           "pages": 1,
           "fonts": [
             "BWMSZN+LiberationSerif-Bold          CID TrueType      Identity-H       yes yes yes     12  0",
@@ -861,7 +861,7 @@
             "5b9f5e673b4ae5c9d9902bb0730b8d9057bbbbab11f9c8815c358354d41dc3de"
           ],
           "visual": "human acceptance outstanding",
-          "at": "2026-12-24T23:20:46.425866+00:00"
+          "at": "2026-12-24T23:26:53.313692+00:00"
         },
         "print": {
           "sha256": "b404d674033065ec217fb4efc6d6d46a8014466171ff7b5f8cb553d91f1b574d",
@@ -874,7 +874,7 @@
             "d05ebd1ba7642abbe7f5bdce3750609227a5eca52e77715bda3017e7750b1ca3"
           ],
           "visual": "human acceptance outstanding",
-          "at": "2026-12-24T23:20:46.560401+00:00"
+          "at": "2026-12-24T23:26:53.456942+00:00"
         },
         "dossier": {
           "sha256": "e8258891e5d9615b847e2d0919e871cd9d9e561584c81937b1469d70b7cfc0d7",
@@ -1685,19 +1685,19 @@
             "9cbebd148b02fb69a4ea95e6d1acdba1f4ad50ecfc16624feb58d69bbe0127dd"
           ],
           "visual": "human acceptance outstanding",
-          "at": "2026-12-24T23:20:57.220088+00:00",
-          "assemblySeconds": 2.8781074170256034
+          "at": "2026-12-24T23:27:04.619218+00:00",
+          "assemblySeconds": 2.8748820839682594
         },
         "resources": {
-          "seconds": 21.46376691700425,
-          "macPeakBytes": 312459264
+          "seconds": 21.845011041034013,
+          "macPeakBytes": 298614784
         }
       }
     },
     "packages": {
       "passed": true,
       "sha256": "a80a609c1580b228e478f5cf6c0c7e07c396dc7098f03042ab4c2d2f3270532f",
-      "ms": 69,
+      "ms": 82,
       "markers": [
         "reader.tgz",
         "runtime.tgz"
@@ -1705,16 +1705,16 @@
     },
     "legacy": {
       "passed": true,
-      "sha256": "f7adc07f34cf3012f7a31e903761e25b85fd6500bc5adf28b086fe7d550659db",
-      "ms": 375,
+      "sha256": "d0efffb7e19ca0b1d421f39b775fa3866a30274c42a3adb3941537dc99a2f722",
+      "ms": 414,
       "markers": [
         "10 passed"
       ]
     },
     "gateway": {
       "passed": true,
-      "sha256": "a5621d4d436b82d825f9be6515f39014bf7c3906fb0b19439d62b3b0c37fdca9",
-      "ms": 23047,
+      "sha256": "a6e15541f24cfe5d642212c77878016cbf25a2e0459e28b807ea7912d61e0ced",
+      "ms": 26140,
       "markers": [
         "PASS Lex 4i authenticated",
         "PASS independent private re-upload",
@@ -1727,7 +1727,7 @@
     "contract": {
       "passed": true,
       "sha256": "61ddbf0f39483f39edd1c791f515922505c13aacb9d48ab58beb99d7e9dcf7a2",
-      "ms": 1466,
+      "ms": 1996,
       "markers": [
         "PASS six boundaries"
       ]
@@ -1735,7 +1735,7 @@
     "negatives": {
       "passed": true,
       "sha256": "c9910a17e6596a745faf92a249067ed9fd92ee90b66c1cdac59771c0c971d14a",
-      "ms": 560,
+      "ms": 507,
       "markers": [
         "PASS negative exports",
         "Rejected fixed OCR",
@@ -1745,8 +1745,8 @@
     },
     "benchmark": {
       "passed": true,
-      "sha256": "e3ac67b7d11d39836c43d97454533b8341dd1aec64a238ec5ca0a68f2a35b3fa",
-      "ms": 563,
+      "sha256": "4421abbbe8fd60642ee6932623860528471de6c3897c6c4f6c7eecb4f6d597be",
+      "ms": 610,
       "markers": [
         "\"cer\"",
         "\"degraded\""
@@ -1754,8 +1754,8 @@
     },
     "authority": {
       "passed": true,
-      "sha256": "e5cd3a2d5bfd742e9a4d6a8d1b808fc8698cadb32ab5917c90cc9ecc9bbed206",
-      "ms": 157,
+      "sha256": "7d1c52741f865e4181fea67f98409cf716a111d4046dcbacf732a1f7c25862f5",
+      "ms": 160,
       "markers": [
         "bounded investigator"
       ]
@@ -1763,7 +1763,7 @@
     "disabled": {
       "passed": true,
       "sha256": "54ed147ca15c82f9f372893145c8977ed208a7a48a0cb53b3fe5abdad33d78a5",
-      "ms": 1386,
+      "ms": 1441,
       "markers": [
         "PASS isolated navigation disabled"
       ]
@@ -1802,8 +1802,8 @@
     "LEX-35"
   ],
   "inputs": {
-    "source": "e817fb9d8ced22e377ccc7ab67734c49064fae821a116ef553bf32ce9fbca802",
-    "at": 1798154431989
+    "source": "04fe390b8e96105ebd665e50ff685de75b2aea4334661526900ca55e6fce0ef2",
+    "at": 1798154797188
   },
   "policy": "2cac50aee855068e048d4b63d9845be5b21c9b23c309d8d485da1d87e7ab78f7",
   "negativeControls": [

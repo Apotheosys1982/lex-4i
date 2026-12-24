@@ -13,7 +13,7 @@
       "246bf00f5ef83a1f3643e79e9983fc425ab40437ad2397753cada18073668c18"
     ],
     "visual": "human acceptance outstanding",
-    "at": "2026-12-24T23:20:37.474459+00:00"
+    "at": "2026-12-24T23:26:44.495648+00:00"
   },
   "pleading": {
     "sha256": "e857a9ef863c59ab441e0f08bcde26c509e12fea8e2c3de881a611d29b24ffbc",
@@ -29,7 +29,7 @@
       "e21b4fcf7ae1b025dfadb2136d42e876c0c19442c711a7ca73d579254a2af8fe"
     ],
     "visual": "human acceptance outstanding",
-    "at": "2026-12-24T23:20:37.621556+00:00"
+    "at": "2026-12-24T23:26:44.636964+00:00"
   },
   "MC-025": {
     "sha256": "680febfb5f78660e53e8fffe5af34fef622fcd8932a2976fb41e256fa601e561",
@@ -50,7 +50,7 @@
       "246bf00f5ef83a1f3643e79e9983fc425ab40437ad2397753cada18073668c18"
     ],
     "visual": "human acceptance outstanding",
-    "at": "2026-12-24T23:20:38.091722+00:00"
+    "at": "2026-12-24T23:26:45.120171+00:00"
   },
   "RCI-1": {
     "sha256": "3c39bb44c1d91fe05ad31285e52389e6d93aed6898a5b2a2c0d4632fb0e3066a",
@@ -97,7 +97,7 @@
       "246bf00f5ef83a1f3643e79e9983fc425ab40437ad2397753cada18073668c18"
     ],
     "visual": "human acceptance outstanding",
-    "at": "2026-12-24T23:20:44.112071+00:00"
+    "at": "2026-12-24T23:26:50.942790+00:00"
   },
   "sanitation": {
     "sha256": "8e4dd939d6e00b37c791a30f9253a142ed492d2cf6ed2fc663319935ddcbc168",
@@ -105,7 +105,7 @@
     "review": "compare all approved regions visually"
   },
   "secondary": {
-    "sha256": "0f0a11988b4094885dad70649c67fd4584f2f2cb6769c9c08d7455034e9b70dc",
+    "sha256": "710cca6944510668aa41ed81fbd9ac810e8b2fb5b4678dbea85ff87e7d5c457c",
     "pages": 1,
     "fonts": [
       "BWMSZN+LiberationSerif-Bold          CID TrueType      Identity-H       yes yes yes     12  0",
@@ -116,7 +116,7 @@
       "5b9f5e673b4ae5c9d9902bb0730b8d9057bbbbab11f9c8815c358354d41dc3de"
     ],
     "visual": "human acceptance outstanding",
-    "at": "2026-12-24T23:20:46.425866+00:00"
+    "at": "2026-12-24T23:26:53.313692+00:00"
   },
   "print": {
     "sha256": "b404d674033065ec217fb4efc6d6d46a8014466171ff7b5f8cb553d91f1b574d",
@@ -129,7 +129,7 @@
       "d05ebd1ba7642abbe7f5bdce3750609227a5eca52e77715bda3017e7750b1ca3"
     ],
     "visual": "human acceptance outstanding",
-    "at": "2026-12-24T23:20:46.560401+00:00"
+    "at": "2026-12-24T23:26:53.456942+00:00"
   },
   "dossier": {
     "sha256": "e8258891e5d9615b847e2d0919e871cd9d9e561584c81937b1469d70b7cfc0d7",
@@ -940,11 +940,11 @@
       "9cbebd148b02fb69a4ea95e6d1acdba1f4ad50ecfc16624feb58d69bbe0127dd"
     ],
     "visual": "human acceptance outstanding",
-    "at": "2026-12-24T23:20:57.220088+00:00",
-    "assemblySeconds": 2.8781074170256034
+    "at": "2026-12-24T23:27:04.619218+00:00",
+    "assemblySeconds": 2.8748820839682594
   },
   "resources": {
-    "seconds": 21.46376691700425,
-    "macPeakBytes": 312459264
+    "seconds": 21.845011041034013,
+    "macPeakBytes": 298614784
   }
 }
