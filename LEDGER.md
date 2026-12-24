@@ -15,3 +15,8 @@
 | Earlier successful components could mask an incomplete product | Bound the candidate to frozen EIL ownership rules and separate open rows | [Receipt](docs/proof/acceptance.json). Independent review outstanding |
 
 **Proposed ledger contribution** — Public feature suspension must also invalidate legacy configuration, fragment navigation and saved activation pathways. Verify rendered controls, delegated links, requests, keyboard and touch behavior against deployed pages. Preserve independent private entry and application workflows. No changes were made to the canonical Intervention Ledger.
+
+## Recovery corrections
+
+- The baseline CLI resolved review-boundary documents relative to a checkout. The installed wheel failed preflight. The wheel now carries those same documents, including the human-review and legal boundaries. The installed invocation passed with no source import path.
+- A new MIME delimiter changed the synthetic message digest on each run. That correctly changed the source locator in the report. The test generator now retains the original synthetic delimiter. An independent rebuild reproduced the same source-linked PDF bytes.

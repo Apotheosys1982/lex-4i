@@ -20,7 +20,8 @@ from .validators import (
 
 
 def run(matter_folder: Path, output_folder: Path) -> int:
-    project_root = Path(__file__).resolve().parents[1]
+    packaged_docs = Path(__file__).resolve().parent / "boundaries"
+    project_root = packaged_docs if packaged_docs.is_dir() else Path(__file__).resolve().parents[1]
     matter_folder = matter_folder.resolve()
     output_folder.mkdir(parents=True, exist_ok=True)
 

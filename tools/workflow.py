@@ -42,6 +42,9 @@ mail.add_attachment(
     subtype="png",
     filename="copy.png",
 )
+# Freeze the synthetic MIME delimiter so repeated builds preserve the source digest.
+mail.set_boundary("===============7612921687561642853==")
+(out / "reply.eml").write_bytes(mail.as_bytes())
 reply = ingest(vault, "reply.eml", mail.as_bytes())
 check(reply["attachments"] and reply["pages"][0]["sensitivity"])
 doc = Document()
