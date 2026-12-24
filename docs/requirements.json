@@ -1,0 +1,584 @@
+[
+  {
+    "id": "LEX-01",
+    "owner": "Lex",
+    "name": "Mission",
+    "implementation": [
+      "web/main.jsx",
+      "lex_4i/workstation.py"
+    ],
+    "proof": [
+      "browser",
+      "host"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Partial vertical only. Institutional production remains open."
+  },
+  {
+    "id": "LEX-02",
+    "owner": "Lex",
+    "name": "Licensing",
+    "implementation": [
+      "tools/dependencies.mjs",
+      "LICENSE"
+    ],
+    "proof": [
+      "packages"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Rights for downstream commercial distribution require separate review."
+  },
+  {
+    "id": "LEX-03",
+    "owner": "Lex",
+    "name": "Original workflow",
+    "implementation": [
+      "lex_4i/cli.py",
+      "tests/test_redteam.py"
+    ],
+    "proof": [
+      "legacy"
+    ],
+    "release": "candidate",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "The original eight tests cover the structured Markdown path."
+  },
+  {
+    "id": "LEX-04",
+    "owner": "Lex",
+    "name": "Four planes",
+    "implementation": [
+      "gateway/adapter.mjs",
+      "web/evidence.js",
+      "gateway/Private.jsx"
+    ],
+    "proof": [
+      "gateway",
+      "contract"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Trusted in-process frontend. Private ReportLab production requires local operator."
+  },
+  {
+    "id": "LEX-05",
+    "owner": "ClaimsForge",
+    "name": "Reader",
+    "implementation": [
+      "05_Packages/DocumentReader/read-document.js",
+      "05_Packages/DocumentReader/assets.js"
+    ],
+    "proof": [
+      "packages",
+      "browser"
+    ],
+    "release": "candidate",
+    "dependency": "DocumentReader 1.0.0",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "English only. Review transcriptions."
+  },
+  {
+    "id": "LEX-06",
+    "owner": "Lex",
+    "name": "Production stack",
+    "implementation": [
+      "requirements.lock",
+      "tools/workflow.py"
+    ],
+    "proof": [
+      "host"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Historical binaries differ. No PyMuPDF distribution."
+  },
+  {
+    "id": "LEX-07",
+    "owner": "Lex",
+    "name": "Historical recovery",
+    "implementation": [
+      "lex_4i/publication.py"
+    ],
+    "proof": [
+      "host"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Presets reconstructed from specifications. Original scripts and acceptance comparison unavailable."
+  },
+  {
+    "id": "LEX-08",
+    "owner": "Lex",
+    "name": "Publication geometry",
+    "implementation": [
+      "lex_4i/publication.py"
+    ],
+    "proof": [
+      "host",
+      "negatives"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Human visual acceptance and template expansion outstanding."
+  },
+  {
+    "id": "LEX-09",
+    "owner": "Lex",
+    "name": "Acquisition",
+    "implementation": [
+      "lex_4i/intake.py"
+    ],
+    "proof": [
+      "host",
+      "legacy"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "No general malware isolation, recursive MIME recovery or hostile parser qualification."
+  },
+  {
+    "id": "LEX-10",
+    "owner": "Lex",
+    "name": "Browser OCR",
+    "implementation": [
+      "web/evidence.js",
+      "test/browser.mjs"
+    ],
+    "proof": [
+      "browser"
+    ],
+    "release": "candidate",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Scanned plus native pages. Complex forms and layout need review."
+  },
+  {
+    "id": "LEX-11",
+    "owner": "Lex",
+    "name": "Host OCR",
+    "implementation": [
+      "lex_4i/intake.py",
+      "tools/benchmark.py"
+    ],
+    "proof": [
+      "benchmark",
+      "host"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Four synthetic cases. Advanced layout, automatic rotation and checkbox accuracy unqualified."
+  },
+  {
+    "id": "LEX-12",
+    "owner": "Lex",
+    "name": "Shared matters",
+    "implementation": [
+      "gateway/adapter.mjs",
+      "gateway/Private.jsx"
+    ],
+    "proof": [
+      "authority",
+      "gateway"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Record revisions and shared notes only. Full shared draft and publication workflow pending."
+  },
+  {
+    "id": "LEX-13",
+    "owner": "Lex",
+    "name": "Privacy",
+    "implementation": [
+      "lex_4i/intake.py",
+      "gateway/adapter.mjs"
+    ],
+    "proof": [
+      "authority",
+      "legacy"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "No automatic retention enforcement, at-rest encryption verification or full PII recall."
+  },
+  {
+    "id": "LEX-14",
+    "owner": "Lex",
+    "name": "Redaction",
+    "implementation": [
+      "lex_4i/publication.py",
+      "tools/defects.py"
+    ],
+    "proof": [
+      "host",
+      "negatives"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Operator-supplied top-left regions and known secrets. No guarantee of all sensitive content removal."
+  },
+  {
+    "id": "LEX-15",
+    "owner": "Lex",
+    "name": "Evidence registry",
+    "implementation": [
+      "lex_4i/workstation.py",
+      "tools/forms.py"
+    ],
+    "proof": [
+      "host",
+      "contract"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Basic source index, dates, labeled conflicts and form fetch. Witness matrices and legal research pending."
+  },
+  {
+    "id": "LEX-16",
+    "owner": "CognitionForge",
+    "name": "Coordinator",
+    "implementation": [
+      "src/executive.js"
+    ],
+    "proof": [
+      "contract",
+      "browser"
+    ],
+    "release": "open",
+    "dependency": "CCR rc.10",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Real deterministic runner. No model or general legal dialogue qualified."
+  },
+  {
+    "id": "LEX-17",
+    "owner": "Lex",
+    "name": "Investigation",
+    "implementation": [
+      "gateway/adapter.mjs"
+    ],
+    "proof": [
+      "gateway",
+      "authority"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Bounded record read only. No autonomous host agent."
+  },
+  {
+    "id": "LEX-18",
+    "owner": "Lex",
+    "name": "Analysis",
+    "implementation": [
+      "lex_4i/redteam.py",
+      "web/evidence.js"
+    ],
+    "proof": [
+      "legacy",
+      "browser"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Operator-led challenge and field comparison only. No legal authority validation."
+  },
+  {
+    "id": "LEX-19",
+    "owner": "Lex",
+    "name": "Drafting",
+    "implementation": [
+      "web/main.jsx",
+      "web/evidence.js"
+    ],
+    "proof": [
+      "browser",
+      "contract"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Temporary revision history, lexical support indicators. No section locks."
+  },
+  {
+    "id": "LEX-20",
+    "owner": "Lex",
+    "name": "Compilation",
+    "implementation": [
+      "lex_4i/publication.py",
+      "web/Proof.jsx"
+    ],
+    "proof": [
+      "host",
+      "browser"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "PDF review copies. Browser fonts and layout differ from host."
+  },
+  {
+    "id": "LEX-21",
+    "owner": "Lex",
+    "name": "Forms",
+    "implementation": [
+      "forms/catalog.json",
+      "tools/forms.py",
+      "lex_4i/publication.py"
+    ],
+    "proof": [
+      "host",
+      "negatives"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Eight inventories. Selected text widgets on two forms only. No complete filing, checkbox or continuation validation."
+  },
+  {
+    "id": "LEX-22",
+    "owner": "Lex",
+    "name": "Dossier",
+    "implementation": [
+      "lex_4i/publication.py",
+      "tools/workflow.py"
+    ],
+    "proof": [
+      "host"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "160 pages of synthetic pagination data. Complex multi-volume exhibits pending."
+  },
+  {
+    "id": "LEX-23",
+    "owner": "Lex",
+    "name": "Verification",
+    "implementation": [
+      "lex_4i/publication.py"
+    ],
+    "proof": [
+      "host",
+      "negatives"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Automated structural and render checks. Final manual review and exhaustive visual coverage pending."
+  },
+  {
+    "id": "LEX-24",
+    "owner": "Lex",
+    "name": "Exports",
+    "implementation": [
+      "lex_4i/workstation.py",
+      "web/evidence.js"
+    ],
+    "proof": [
+      "browser",
+      "host"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Local outputs only. No send, signature, filing or Gmail integration."
+  },
+  {
+    "id": "LEX-25",
+    "owner": "Gateway",
+    "name": "Gateway",
+    "implementation": [
+      "adapters/lex.mjs",
+      "server/start.mjs",
+      "server/store.mjs",
+      "tools/provision.mjs",
+      "test/lex.mjs"
+    ],
+    "proof": [
+      "gateway"
+    ],
+    "release": "open",
+    "dependency": "Remote Gateway rc.4",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Private intake bounded to 1 MiB, separate local production. No production assurance."
+  },
+  {
+    "id": "LEX-26",
+    "owner": "Lex",
+    "name": "Workstation",
+    "implementation": [
+      "web/main.jsx",
+      "web/style.css",
+      "gateway/Private.jsx"
+    ],
+    "proof": [
+      "browser",
+      "gateway"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Private workspace handles shared source review. UI parity and physical device acceptance pending."
+  },
+  {
+    "id": "LEX-27",
+    "owner": "Lex",
+    "name": "Sandbox",
+    "implementation": [
+      "tools/build.mjs",
+      "web/main.jsx"
+    ],
+    "proof": [
+      "browser"
+    ],
+    "release": "candidate",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Local English OCR and draft export. No external effects. Live verification separate."
+  },
+  {
+    "id": "LEX-28",
+    "owner": "Gateway",
+    "name": "Public handoff suspended by operator",
+    "implementation": [
+      "ui/WorkspaceLink.jsx",
+      "test/navigation.mjs"
+    ],
+    "proof": [
+      "disabled",
+      "browser"
+    ],
+    "release": "candidate",
+    "dependency": "Remote Gateway rc.4",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Disabled until further notice. Do not restore a private destination."
+  },
+  {
+    "id": "LEX-29",
+    "owner": "Ledger",
+    "name": "EIL enforcement",
+    "implementation": [
+      "tools/acceptance.mjs"
+    ],
+    "proof": [
+      "negatives",
+      "contract"
+    ],
+    "release": "open",
+    "dependency": "EIL v1.2.0",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Policy digest enforced. Same author. Separate reviewer sign-off required."
+  },
+  {
+    "id": "LEX-30",
+    "owner": "Lex",
+    "name": "Workflow",
+    "implementation": [
+      "tools/workflow.py",
+      "test/browser.mjs"
+    ],
+    "proof": [
+      "host",
+      "browser"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Synthetic paths tested independently. No blind third-party corpus or combined all-feature clearance."
+  },
+  {
+    "id": "LEX-31",
+    "owner": "Gateway",
+    "name": "Multi-user",
+    "implementation": [
+      "test/lex.mjs",
+      "test/browser.mjs"
+    ],
+    "proof": [
+      "gateway"
+    ],
+    "release": "open",
+    "dependency": "Remote Gateway rc.4",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Isolated virtual WebAuthn. No physical device, security certification or extended stress."
+  },
+  {
+    "id": "LEX-32",
+    "owner": "Lex",
+    "name": "Product review",
+    "implementation": [
+      "web/main.jsx"
+    ],
+    "proof": [
+      "browser"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Operator and buyer acceptance pending."
+  },
+  {
+    "id": "LEX-33",
+    "owner": "Lex",
+    "name": "Resources",
+    "implementation": [
+      "tools/benchmark.py",
+      "tools/workflow.py"
+    ],
+    "proof": [
+      "host",
+      "benchmark"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Mac process samples only. Child-process and workload ceilings unqualified."
+  },
+  {
+    "id": "LEX-34",
+    "owner": "Lex",
+    "name": "Distribution",
+    "implementation": [
+      "package-lock.json",
+      "requirements.lock",
+      "tools/dependencies.mjs"
+    ],
+    "proof": [
+      "packages"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "Release and recovery are checked separately. No fresh OS provisioning."
+  },
+  {
+    "id": "LEX-35",
+    "owner": "Lex",
+    "name": "Final disposition",
+    "implementation": [
+      "tools/acceptance.mjs"
+    ],
+    "proof": [
+      "legacy",
+      "negatives"
+    ],
+    "release": "open",
+    "dependency": "See package and stack locks, plus the referenced proof runners",
+    "simulation": "Synthetic records only. No external action or real client data.",
+    "remaining": "See BLACKBOX and open rows. No production or physical acceptance."
+  }
+]

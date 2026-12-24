@@ -1,0 +1,444 @@
+[
+  {
+    "id": "LEX-01",
+    "owner": "Lex",
+    "files": [
+      "web/main.jsx",
+      "lex_4i/workstation.py"
+    ],
+    "proof": [
+      "browser",
+      "host"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-02",
+    "owner": "Lex",
+    "files": [
+      "tools/dependencies.mjs",
+      "LICENSE"
+    ],
+    "proof": [
+      "packages"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-03",
+    "owner": "Lex",
+    "files": [
+      "lex_4i/cli.py",
+      "tests/test_redteam.py"
+    ],
+    "proof": [
+      "legacy"
+    ],
+    "release": "candidate"
+  },
+  {
+    "id": "LEX-04",
+    "owner": "Lex",
+    "files": [
+      "gateway/adapter.mjs",
+      "web/evidence.js",
+      "gateway/Private.jsx"
+    ],
+    "proof": [
+      "gateway",
+      "contract"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-05",
+    "owner": "ClaimsForge",
+    "files": [
+      "05_Packages/DocumentReader/read-document.js",
+      "05_Packages/DocumentReader/assets.js"
+    ],
+    "proof": [
+      "packages",
+      "browser"
+    ],
+    "release": "candidate"
+  },
+  {
+    "id": "LEX-06",
+    "owner": "Lex",
+    "files": [
+      "requirements.lock",
+      "tools/workflow.py"
+    ],
+    "proof": [
+      "host"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-07",
+    "owner": "Lex",
+    "files": [
+      "lex_4i/publication.py"
+    ],
+    "proof": [
+      "host"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-08",
+    "owner": "Lex",
+    "files": [
+      "lex_4i/publication.py"
+    ],
+    "proof": [
+      "host",
+      "negatives"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-09",
+    "owner": "Lex",
+    "files": [
+      "lex_4i/intake.py"
+    ],
+    "proof": [
+      "host",
+      "legacy"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-10",
+    "owner": "Lex",
+    "files": [
+      "web/evidence.js",
+      "test/browser.mjs"
+    ],
+    "proof": [
+      "browser"
+    ],
+    "release": "candidate"
+  },
+  {
+    "id": "LEX-11",
+    "owner": "Lex",
+    "files": [
+      "lex_4i/intake.py",
+      "tools/benchmark.py"
+    ],
+    "proof": [
+      "benchmark",
+      "host"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-12",
+    "owner": "Lex",
+    "files": [
+      "gateway/adapter.mjs",
+      "gateway/Private.jsx"
+    ],
+    "proof": [
+      "authority",
+      "gateway"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-13",
+    "owner": "Lex",
+    "files": [
+      "lex_4i/intake.py",
+      "gateway/adapter.mjs"
+    ],
+    "proof": [
+      "authority",
+      "legacy"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-14",
+    "owner": "Lex",
+    "files": [
+      "lex_4i/publication.py",
+      "tools/defects.py"
+    ],
+    "proof": [
+      "host",
+      "negatives"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-15",
+    "owner": "Lex",
+    "files": [
+      "lex_4i/workstation.py",
+      "tools/forms.py"
+    ],
+    "proof": [
+      "host",
+      "contract"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-16",
+    "owner": "CognitionForge",
+    "files": [
+      "src/executive.js"
+    ],
+    "proof": [
+      "contract",
+      "browser"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-17",
+    "owner": "Lex",
+    "files": [
+      "gateway/adapter.mjs"
+    ],
+    "proof": [
+      "gateway",
+      "authority"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-18",
+    "owner": "Lex",
+    "files": [
+      "lex_4i/redteam.py",
+      "web/evidence.js"
+    ],
+    "proof": [
+      "legacy",
+      "browser"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-19",
+    "owner": "Lex",
+    "files": [
+      "web/main.jsx",
+      "web/evidence.js"
+    ],
+    "proof": [
+      "browser",
+      "contract"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-20",
+    "owner": "Lex",
+    "files": [
+      "lex_4i/publication.py",
+      "web/Proof.jsx"
+    ],
+    "proof": [
+      "host",
+      "browser"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-21",
+    "owner": "Lex",
+    "files": [
+      "forms/catalog.json",
+      "tools/forms.py",
+      "lex_4i/publication.py"
+    ],
+    "proof": [
+      "host",
+      "negatives"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-22",
+    "owner": "Lex",
+    "files": [
+      "lex_4i/publication.py",
+      "tools/workflow.py"
+    ],
+    "proof": [
+      "host"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-23",
+    "owner": "Lex",
+    "files": [
+      "lex_4i/publication.py"
+    ],
+    "proof": [
+      "host",
+      "negatives"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-24",
+    "owner": "Lex",
+    "files": [
+      "lex_4i/workstation.py",
+      "web/evidence.js"
+    ],
+    "proof": [
+      "browser",
+      "host"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-25",
+    "owner": "Gateway",
+    "files": [
+      "adapters/lex.mjs",
+      "server/start.mjs",
+      "server/store.mjs",
+      "tools/provision.mjs",
+      "test/lex.mjs"
+    ],
+    "proof": [
+      "gateway"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-26",
+    "owner": "Lex",
+    "files": [
+      "web/main.jsx",
+      "web/style.css",
+      "gateway/Private.jsx"
+    ],
+    "proof": [
+      "browser",
+      "gateway"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-27",
+    "owner": "Lex",
+    "files": [
+      "tools/build.mjs",
+      "web/main.jsx"
+    ],
+    "proof": [
+      "browser"
+    ],
+    "release": "candidate"
+  },
+  {
+    "id": "LEX-28",
+    "owner": "Gateway",
+    "files": [
+      "ui/WorkspaceLink.jsx",
+      "test/navigation.mjs"
+    ],
+    "proof": [
+      "disabled",
+      "browser"
+    ],
+    "release": "candidate"
+  },
+  {
+    "id": "LEX-29",
+    "owner": "Ledger",
+    "files": [
+      "tools/acceptance.mjs"
+    ],
+    "proof": [
+      "negatives",
+      "contract"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-30",
+    "owner": "Lex",
+    "files": [
+      "tools/workflow.py",
+      "test/browser.mjs"
+    ],
+    "proof": [
+      "host",
+      "browser"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-31",
+    "owner": "Gateway",
+    "files": [
+      "test/lex.mjs",
+      "test/browser.mjs"
+    ],
+    "proof": [
+      "gateway"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-32",
+    "owner": "Lex",
+    "files": [
+      "web/main.jsx"
+    ],
+    "proof": [
+      "browser"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-33",
+    "owner": "Lex",
+    "files": [
+      "tools/benchmark.py",
+      "tools/workflow.py"
+    ],
+    "proof": [
+      "host",
+      "benchmark"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-34",
+    "owner": "Lex",
+    "files": [
+      "package-lock.json",
+      "requirements.lock",
+      "tools/dependencies.mjs"
+    ],
+    "proof": [
+      "packages"
+    ],
+    "release": "open"
+  },
+  {
+    "id": "LEX-35",
+    "owner": "Lex",
+    "files": [
+      "tools/acceptance.mjs"
+    ],
+    "proof": [
+      "legacy",
+      "negatives"
+    ],
+    "release": "open"
+  }
+]

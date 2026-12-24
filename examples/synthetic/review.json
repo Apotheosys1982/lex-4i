@@ -1,0 +1,41 @@
+{
+  "title": "Evidence review memorandum",
+  "matter": "EXAMPLE 014",
+  "revision": "R2",
+  "sections": [
+    {
+      "title": "Scope and method",
+      "lines": [
+        "This synthetic review compares a scanned hearing record with a later response. The figures below are transcriptions. Confirm them against the original records before relying on the comparison."
+      ]
+    },
+    {
+      "title": "Evidence comparison",
+      "lines": [
+        "REVIEW 58188 records \u201cAmount: 2700\u201d [Exhibit A, page 1]. The reply states \u201cAmount: 3700\u201d [Exhibit B, page 1]. The records differ by 1,000."
+      ]
+    },
+    {
+      "title": "Alternative explanation",
+      "lines": [
+        "The reply could reflect a revised period or an adjustment. Neither record identifies the accounting period. A change in amount alone does not establish the reason for it."
+      ]
+    },
+    {
+      "title": "Request for corroboration",
+      "lines": [
+        "Please provide the original register, the period covered by each entry and any dated adjustment. Retain the conflict as unresolved until those records have been reconciled."
+      ]
+    }
+  ],
+  "rows": [
+    [
+      "Exhibit A   /   p. 1",
+      "Original hearing record    \u00b7    cea93dc69fe7a0192d"
+    ],
+    [
+      "Exhibit B   /   p. 1",
+      "Reply    \u00b7    c59fd9c23748d259eb"
+    ]
+  ]
+}

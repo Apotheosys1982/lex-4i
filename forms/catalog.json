@@ -1,0 +1,82 @@
+[
+  {
+    "id": "MC-025",
+    "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-11/mc025.pdf",
+    "effective": "July 1, 2009",
+    "authority": "Judicial Council of California",
+    "retrieved": "2026-12-24",
+    "sha256": "b0ca1509f2c3de152518079de7c1eb2771eaa1eb7da457c2e918498894f6f0af",
+    "pages": 1,
+    "widgets": 12
+  },
+  {
+    "id": "RCI-1",
+    "url": "https://www.dir.ca.gov/dlse/DLSEFormRCI-1.pdf",
+    "effective": "07/2024",
+    "authority": "California DIR",
+    "retrieved": "2026-12-24",
+    "sha256": "0d7647b7a8f40769b0401e0e248e6d075aaf1f07d550cef579a152ce50088be7",
+    "pages": 8,
+    "widgets": 162
+  },
+  {
+    "id": "SUM-100",
+    "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-11/sum100.pdf",
+    "effective": "July 1, 2009",
+    "authority": "Judicial Council of California",
+    "retrieved": "2026-12-24",
+    "sha256": "aa5b1a4933e81c40e16053c043e8ed9c460682da4e0986d6d6483a72c8245a8b",
+    "pages": 1,
+    "widgets": 27
+  },
+  {
+    "id": "SUM-200(A)",
+    "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-11/sum200a.pdf",
+    "effective": "January 1, 2007",
+    "authority": "Judicial Council of California",
+    "retrieved": "2026-12-24",
+    "sha256": "18aa2f267398d46c9c7dd970e3048f935deedee0488b10739e7ab1b99fbbeff9",
+    "pages": 1,
+    "widgets": 13
+  },
+  {
+    "id": "CM-010",
+    "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-11/cm010.pdf",
+    "effective": "July 1, 2026",
+    "authority": "Judicial Council of California",
+    "retrieved": "2026-12-24",
+    "sha256": "2e97e4010e077b4d2da33847802806e33b7bee0a39f020fb7b3b6be644f37c55",
+    "pages": 3,
+    "widgets": 87
+  },
+  {
+    "id": "CM-015",
+    "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-11/cm015.pdf",
+    "effective": "July 1, 2007",
+    "authority": "Judicial Council of California",
+    "retrieved": "2026-12-24",
+    "sha256": "e163bd8113a72b92ba347012d12b666cfff98c5b3d973211f37a4a7821adab26",
+    "pages": 3,
+    "widgets": 129
+  },
+  {
+    "id": "CM-110",
+    "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-11/cm110.pdf",
+    "effective": "January 1, 2024",
+    "authority": "Judicial Council of California",
+    "retrieved": "2026-12-24",
+    "sha256": "c9ac990715a8b8163c11b2df53a246062f13141cce2be09da2b10aa8df3d4196",
+    "pages": 5,
+    "widgets": 204
+  },
+  {
+    "id": "FW-001",
+    "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-11/fw001.pdf",
+    "effective": "March 1, 2026",
+    "authority": "Judicial Council of California",
+    "retrieved": "2026-12-24",
+    "sha256": "8673409dc980bade5c3c534d0b6523e1abde4355f3fa72128dee85dc8ac3ce66",
+    "pages": 2,
+    "widgets": 132
+  }
+]

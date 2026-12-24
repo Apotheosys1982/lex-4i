@@ -1,0 +1,176 @@
+{
+  "archives": {
+    "WorkspaceLink.jsx": "215eca8c95aba5db7f99fcc7d6bcfd7dcf3f213ccb6e99c528cfe1c0aaeeb8c4",
+    "reader.tgz": "d7430923f3196facdd0aba03e68085085530906205393ff88959495bc9f45325",
+    "runtime.tgz": "80d533007499c367922096d81ab5a9788cf3869e12efadbdb77c06506b56bfa2"
+  },
+  "fonts": {
+    "LiberationSans-Bold.ttf": "788abee4c806d660e8aee46689dd8540cd4bb98da03dcc9d171ce3efd99a9173",
+    "LiberationSans-Regular.ttf": "76d04c18ea243f426b7de1f3ad208e927008f961dc5945e5aad352d0dfde8ee8",
+    "LiberationSerif-Bold.ttf": "d754ba427cfe0bca54ae052384baa8f842da5bd6550ad4da024ac441e7a7d5ce",
+    "LiberationSerif-Regular.ttf": "058ea80864aef09a23f45cbec2bb5400bc3dfbdea01c3f10538a21fcb497fb74"
+  },
+  "libraries": {
+    "Pygments": {
+      "license": "BSD-2-Clause",
+      "recordSha256": "8e66351a22c8ad087fac26387dc937b4a8933b4755452eaa9b7ef167915face5",
+      "version": "2.21.1"
+    },
+    "brotli": {
+      "license": "MIT",
+      "recordSha256": "8907afeceb7d559e10aaa3d09bea7bc637afbd4b3c443670fce4c8cce6c717cc",
+      "version": "1.2.1"
+    },
+    "cffi": {
+      "license": "MIT-0",
+      "recordSha256": "a3aeea9e7cf7e156752948d8c7273687d0b2d910ff0779bc2171bfd67b4fa248",
+      "version": "2.1.1"
+    },
+    "charset-normalizer": {
+      "license": "MIT",
+      "recordSha256": "f707914f1b7108ae3d416ed591579e649d0df418a2d041a0dfa9523b83018f36",
+      "version": "3.5.3"
+    },
+    "cryptography": {
+      "license": "Apache-2.0 OR BSD-3-Clause",
+      "recordSha256": "3c0683f27b89f8d5521b8add1035271a7b3d63222c81beefee78ca34928cafd2",
+      "version": "51.0.1"
+    },
+    "cssselect2": {
+      "license": "Review upstream metadata",
+      "recordSha256": "2f6b9a3eb933bb2137c706d59472329d1f10ef1889a61df0a71cc888a00e5c06",
+      "version": "0.10.1"
+    },
+    "defusedxml": {
+      "license": "PSFL",
+      "recordSha256": "8d83b6f0c94380f24506bd6d01e9a3a8858aac7a9118bc9e7dee21e6b566d13c",
+      "version": "0.7.1"
+    },
+    "fonttools": {
+      "license": "MIT",
+      "recordSha256": "5e3bdd444f81ff4cb75ad2a7c4fb9694c1c75971a7bbe1985cb4c7a314591234",
+      "version": "4.69.1"
+    },
+    "iniconfig": {
+      "license": "MIT",
+      "recordSha256": "0000f3396bc6bfd4ddf9c29d9a1f4c099b1b18479ef23a3a6548278c7cf9f48d",
+      "version": "2.3.1"
+    },
+    "lxml": {
+      "license": "BSD-3-Clause",
+      "recordSha256": "8daa99a974272b9b96ff8fd8810784f3fcf4ec34ee7b564ad729e5dc875418d7",
+      "version": "6.2.1"
+    },
+    "packaging": {
+      "license": "Apache-2.0 OR BSD-2-Clause",
+      "recordSha256": "f126cfa5a988ba4ff9640e4bf3fd39c0f42fc05a83924b1cbd8e0e81fc2b0a55",
+      "version": "26.4"
+    },
+    "pdfminer.six": {
+      "license": "MIT",
+      "recordSha256": "1c5ec42722a88ecdaad33ce2cb737f473c00db86816c8c89fb41bc53f48193b2",
+      "version": "20251230"
+    },
+    "pdfplumber": {
+      "license": "Review upstream metadata",
+      "recordSha256": "459bc266df829297c27bfd313f01865f4941b238949acfcc72c2c6f5a140ab3f",
+      "version": "0.11.9"
+    },
+    "pillow": {
+      "license": "MIT-CMU",
+      "recordSha256": "f96700e5abcbfc2390cc52bb036e33ebd9cd5f19483b8199bfee0c325786e239",
+      "version": "13.0.0"
+    },
+    "pluggy": {
+      "license": "MIT",
+      "recordSha256": "bab7152cdb6aaa818c2be8786237e032b04022f00e928d71e8dc732b768d6e6d",
+      "version": "1.7.0"
+    },
+    "pycparser": {
+      "license": "BSD-3-Clause",
+      "recordSha256": "82e22bb4a55fcfb3e999c69dcbf31cadd864bfdb818b530dbef6e4d9528bb1f7",
+      "version": "3.12"
+    },
+    "pydyf": {
+      "license": "Review upstream metadata",
+      "recordSha256": "f573f46759a4bfb6740691de5d06595cf127155e0264334094f0a023af5878c5",
+      "version": "0.13.0"
+    },
+    "pypdf": {
+      "license": "BSD-3-Clause",
+      "recordSha256": "3fb967e5976fec27ca7bca68d99ae91d27a3b09e80f40f2c5649457b7ecae3aa",
+      "version": "6.21.4"
+    },
+    "pypdfium2": {
+      "license": "BSD-3-Clause, Apache-2.0, dependency licenses",
+      "recordSha256": "c65a92140fa2bb5bbcbf1168e903c66a07956c7c7703355abb8b38d706e1b317",
+      "version": "5.16.0"
+    },
+    "pyphen": {
+      "license": "GPL-2.0-or-later OR LGPL-2.1-or-later OR MPL-1.1",
+      "recordSha256": "b8f6f8c9f2b6a45b63d4744db6e1193f4641cab3c38f2818cc23912c14036ba1",
+      "version": "0.19.0"
+    },
+    "pytest": {
+      "license": "MIT",
+      "recordSha256": "1cdad3f11ec47c4569c57a9ab6b19f3cd26aabdd1d6bd8e0a1ddf58184938069",
+      "version": "9.2.0"
+    },
+    "python-docx": {
+      "license": "MIT",
+      "recordSha256": "12c3f5a29037038240513972e67e26bd2ffbbdd56e23dd93a05b6e49423f5cbc",
+      "version": "1.2.0"
+    },
+    "reportlab": {
+      "license": "BSD license (see license.txt for details), Copyright (c) 2000-2025, ReportLab Inc.",
+      "recordSha256": "bed1cc85c17ace9227046b163a98d6c16696d52c63289cd8bddaec0b126a35bd",
+      "version": "4.4.10"
+    },
+    "tinycss2": {
+      "license": "Review upstream metadata",
+      "recordSha256": "6207761ce025bef201d6326bc82eedba4658dd2d680a2a35040b50e29b92a3b4",
+      "version": "1.5.1"
+    },
+    "tinyhtml5": {
+      "license": "Review upstream metadata",
+      "recordSha256": "588be4ccb7b9deadc1dfcbcef9c45e3b8ef6b91b2531cc3dafbf24e1aade8174",
+      "version": "2.1.0"
+    },
+    "typing_extensions": {
+      "license": "PSF-2.0",
+      "recordSha256": "9e07fea845cac76293d927afa7157a14ecba39b318bc8af236b8de530b7656c1",
+      "version": "4.16.0"
+    },
+    "typst": {
+      "license": "Apache-2.0",
+      "recordSha256": "10c7904cb16e0d49137caf9bdde587fe70a5a955d85c26b0d2849eabfbcde5c0",
+      "version": "0.15.2"
+    },
+    "weasyprint": {
+      "license": "Review upstream metadata",
+      "recordSha256": "35534d5035307009d88167594bfab6082383f8a70734a35a9243039cbdf832a1",
+      "version": "66.0"
+    },
+    "webencodings": {
+      "license": "Review upstream metadata",
+      "recordSha256": "19c0baa379ed8a45d37b9911a7f5e111b6b0022709fa735185dde53cff120ad8",
+      "version": "0.6.1"
+    },
+    "zopfli": {
+      "license": "Apache-2.0",
+      "recordSha256": "fd064eb87c8fc60793ff86eaf1f6350d563f8a2bd7507f6afea76bda168335a3",
+      "version": "0.4.3"
+    }
+  },
+  "node": "v26.0.0",
+  "platform": "Darwin arm64",
+  "python": "3.12.13",
+  "tools": {
+    "dot": "dot - graphviz version 16.1.2 (20261121.0218)",
+    "pdffonts": "pdffonts version 26.12.0",
+    "pdfinfo": "pdfinfo version 26.12.0",
+    "pdftoppm": "pdftoppm version 26.12.0",
+    "pdftotext": "pdftotext version 26.12.0",
+    "tesseract": "tesseract 5.5.5"
+  }
+}

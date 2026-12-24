@@ -16,3 +16,9 @@ outputs/*
 receipts/*
 !receipts/.gitkeep
 !receipts/*.md
+
+node_modules/
+vendor/
+.netlify/
+.vault/
+.env*

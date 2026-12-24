@@ -1,0 +1,9 @@
+# Lex 4i maintenance
+
+Preserve the original structured Markdown CLI and its eight tests. Read CONTRACT, SECURITY, docs/requirements.json and LEDGER before modifying behavior. Only synthetic inputs belong here. Do not commit user uploads, OCR, private workspaces, provider destinations, credentials, agent traces, downloaded government originals or unreviewed exports. Inspect generated assets as well as code.
+
+Read the Engineering Intervention Ledger skill EIL-FUNCTIONAL-INTEGRITY-001 and its acceptance interface. Keep operator decisions separate from implementation, observable test results and human acceptance. Use a separate policy checkout, verify digests and run fresh checks per RECOVERY. Keep known gaps attached to their requirement IDs. A component pass cannot qualify a complete matter workflow.
+
+Keep disabled public navigation disabled until the owner explicitly changes that instruction. Build against checksum-pinned owner packages. The public site may process synthetic inputs in memory only. Never add telemetry, credentials, external processing, or protected operations there. No filings, external messages or operative signatures.
+
+Changes to Gateway authentication, ClaimsForge recognition, CCR planning or ledger policy belong upstream. Preserve original licenses. No reauthorization of third parties is implied. Test on an isolated installation and verify the exact deployed artifacts before updating status.

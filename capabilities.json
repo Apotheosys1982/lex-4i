@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "lex4i",
+  "version": "0.2.0-rc.1",
+  "interface": "local operator or reviewed agent job",
+  "cli": {
+    "lex-4i": [
+      "run"
+    ],
+    "lex-studio": [
+      "intake",
+      "search",
+      "index",
+      "compose",
+      "pleading",
+      "fill",
+      "verify",
+      "redact",
+      "assemble",
+      "searchable"
+    ]
+  },
+  "gateway": {
+    "contract": 1,
+    "package": "barros-lex4i",
+    "adapter": "gateway/adapter.mjs",
+    "transport": "ipc:adapter",
+    "read": [
+      "matters",
+      "read",
+      "investigate"
+    ],
+    "write": [
+      "create",
+      "ingest",
+      "revise"
+    ],
+    "export": [
+      "original"
+    ],
+    "requires": "Gateway sessions and matter grants"
+  },
+  "humanRequired": [
+    "job scope",
+    "redaction areas",
+    "all substantive decisions",
+    "export disposition"
+  ],
+  "notAvailable": [
+    "filing",
+    "signing",
+    "sending",
+    "public workspace navigation",
+    "legal advice",
+    "live inference"
+  ],
+  "qualification": "docs/proof/acceptance.json"
+}

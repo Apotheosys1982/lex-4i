@@ -1,0 +1,2 @@
+PASS isolated navigation disabled, stale bookmark, gray, keyboard, touch and mouse, no private requests
+PASS demo, responsive admin and workspace, role switch, local workflow, no fetch or XHR

@@ -1,0 +1,110 @@
+{
+  "base": "https://barros-lex-4i.netlify.app/",
+  "at": "2026-12-24T23:22:38.470Z",
+  "files": {
+    "app.webmanifest": {
+      "sha256": "9d21f441b1f20da8e5c0f672254f1cc2d48d006d12eaee22df8abd3655a37360",
+      "exact": true
+    },
+    "apple.png": {
+      "sha256": "b704fc501af6fcf7a741793cbd68d595938ad4fc19003efedbfd78f8856f695f",
+      "exact": true
+    },
+    "icon.png": {
+      "sha256": "8c97c20559dde93e4c1555ada95573facb8510ff21f4692860f74cce87cc8950",
+      "exact": true
+    },
+    "index.html": {
+      "sha256": "f0994086f55f11359f9f892851b5520843e60702a34158d740366f6f36d71b34",
+      "exact": false
+    },
+    "large.png": {
+      "sha256": "3fb52a25427cae0e2aad1b32118ee33ac8af39c8f01b49e0f320e8ac6f6e81a8",
+      "exact": true
+    },
+    "notices.txt": {
+      "sha256": "51ab73480f41b91c2df7db1fdb3ecb01ef0deab9da8f0bad4cfba3b57e189a99",
+      "exact": true
+    },
+    "share.png": {
+      "sha256": "e8f75fdb2f5d05dee37b8c0c2b409f7054dc0d12f61e8d6b978283c75aba16d2",
+      "exact": true
+    },
+    "assets/english.js": {
+      "sha256": "841915e930bb1927067cadee3ebc500611c4e93ff0ce48240a9b1f2cd8fd1ad1",
+      "exact": true
+    },
+    "assets/index-Bdgublqk.js": {
+      "sha256": "1f0d4c283350129880d409dc445e29da217f3f09ce68e9ff52ba83a87df003b2",
+      "exact": true
+    },
+    "assets/index-SA3yah_U.css": {
+      "sha256": "05fc71d86aa56bc9183bd85eacc64a7b45036721b9a9f80e1ad20808e0b81b0c",
+      "exact": true
+    },
+    "assets/inter-cyrillic-ext-wght-normal-msQlbvh4.woff2": {
+      "sha256": "3dbdfc81234bd786067d769931f1d0906c68d28680f642b5a3f2de7b46abb0fe",
+      "exact": true
+    },
+    "assets/inter-cyrillic-wght-normal-2agz58b6.woff2": {
+      "sha256": "1edcfd00add24ab7d3d5615c581ebcfcb05f18490679092d25ed39551dba086c",
+      "exact": true
+    },
+    "assets/inter-greek-ext-wght-normal-B3KD7d9_.woff2": {
+      "sha256": "9f4d457df581f97116a801ebbb317f42fd18c15362ac63622dcd783d757de798",
+      "exact": true
+    },
+    "assets/inter-greek-wght-normal-Cya7PFu9.woff2": {
+      "sha256": "3200c2fa36ae1ea9bf3090889e9c3fb97cab4422df551400eb46c2dca3c93ae3",
+      "exact": true
+    },
+    "assets/inter-latin-ext-wght-normal-D1UEuuI2.woff2": {
+      "sha256": "8bfb02595f5ea5b0869793008207c2b3cd9f8bebb4760c53f761c23c5d80b110",
+      "exact": true
+    },
+    "assets/inter-latin-wght-normal-B-_oQOMI.woff2": {
+      "sha256": "7607354f1c7c3affaa83d5efbc70b35528d5f4a9d2976f5537c21a5ffc9caa90",
+      "exact": true
+    },
+    "assets/inter-vietnamese-wght-normal-DhWuCktV.woff2": {
+      "sha256": "b3d4ae8f6a279afbc6693def1554dfdd725aa35e3fef0ded09e227c644a858be",
+      "exact": true
+    },
+    "assets/language-core.js": {
+      "sha256": "eef5f8b2f8e20e150680b20adaec4a60babafee3adbe8a94583c81fee46e8680",
+      "exact": true
+    },
+    "assets/pages.js": {
+      "sha256": "b4c8353ded0d88d2e2009574a29eb4e0c3ff7e942ecdf51ef5f71566a9667f31",
+      "exact": true
+    },
+    "assets/reader.js": {
+      "sha256": "87b315f443ebde87ad2636f9de265fb8f3e6c208e57bf2f69521b22e4272f23b",
+      "exact": true
+    },
+    "assets/source-serif-4-cyrillic-ext-wght-normal-DHTKMUil.woff2": {
+      "sha256": "da49e14ae1d459f3d04cf4555fb954f6e54b247b708f8cfe2d8e7e4ee3c6829b",
+      "exact": true
+    },
+    "assets/source-serif-4-cyrillic-wght-normal-B1g8a0vD.woff2": {
+      "sha256": "a81082707b85203d7f2ae33833f7ae0bf832db167c8710f92f805a9808fb051a",
+      "exact": true
+    },
+    "assets/source-serif-4-greek-wght-normal-BpXpdlRW.woff2": {
+      "sha256": "54c4728aa0fd97d59b89b6d89b230065794b4c088c55efe71abc9ce882cfa853",
+      "exact": true
+    },
+    "assets/source-serif-4-latin-ext-wght-normal-BVZ5su8S.woff2": {
+      "sha256": "d10ccbbd0dc4ebae2938958dc1f622a53460fe297e9c958564742dd684309c3f",
+      "exact": true
+    },
+    "assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2": {
+      "sha256": "382475f38242c52d42a3e5ff8dc69b5d73f10d0d21e4550b5fe232984688779a",
+      "exact": true
+    },
+    "assets/source-serif-4-vietnamese-wght-normal-BsaNuasd.woff2": {
+      "sha256": "c3de01b5144e1a2d7e70eeaf66ab92afdedcc4424ed1d7ffc1993a657d1c762a",
+      "exact": true
+    }
+  }
+}

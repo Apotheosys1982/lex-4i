@@ -1,0 +1,5 @@
+PASS isolated navigation disabled, stale bookmark, gray, keyboard, touch and mouse, no private requests
+Ready ms 615
+Unknown scan + native PDF ms 2427
+Network exceptions []
+PASS browser workspace, real OCR, quote, chronology, review, downloads, session clearance, public control disabled

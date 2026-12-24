@@ -1,0 +1,49 @@
+{
+  "cases": [
+    {
+      "name": "clean",
+      "truth": "Notice of review\nRecord 48271\nItem 28\nTotal 950\nHearing pending",
+      "actual": "Notice of review\nRecord 48271\nItem 28\nTotal 950\nHearing pending",
+      "engine": "tesseract 5.5.5",
+      "cer": 0.0,
+      "wer": 0.0,
+      "critical": true,
+      "ordered": true,
+      "seconds": 0.13651924999430776
+    },
+    {
+      "name": "rotated",
+      "truth": "Notice of review\nRecord 48271\nItem 28\nTotal 950\nHearing pending",
+      "actual": "Notice of review\nRecord 48271\nItem 28\nTotal 950\nHearing pending",
+      "engine": "tesseract 5.5.5",
+      "cer": 0.0,
+      "wer": 0.0,
+      "critical": true,
+      "ordered": true,
+      "seconds": 0.09914825006853789
+    },
+    {
+      "name": "degraded",
+      "truth": "Notice of review\nRecord 48271\nItem 28\nTotal 950\nHearing pending",
+      "actual": "Notice of review\nRecord 48271\ntem 28\nTotal 950\nHearing pending",
+      "engine": "tesseract 5.5.5",
+      "cer": 0.015873015873015872,
+      "wer": 0.09090909090909091,
+      "critical": true,
+      "ordered": false,
+      "seconds": 0.10976429097354412
+    },
+    {
+      "name": "screen",
+      "truth": "Notice of review\nRecord 48271\nItem 28\nTotal 950\nHearing pending",
+      "actual": "Notice of review\nRecord 48271\nItem 28\nTotal 950\nHearing pending",
+      "engine": "tesseract 5.5.5",
+      "cer": 0.0,
+      "wer": 0.0,
+      "critical": true,
+      "ordered": true,
+      "seconds": 0.09039825003128499
+    }
+  ],
+  "peakBytesMac": 67895296
+}

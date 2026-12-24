@@ -1,0 +1,74 @@
+{
+  "base": "https://barros-remote-gateway.netlify.app/",
+  "at": "2026-12-24T23:22:43.288Z",
+  "files": {
+    "app.webmanifest": {
+      "sha256": "4cdbef28844aa80729a3fc585e778f214956d6b56e801115c89e1f544fe7708c",
+      "exact": true
+    },
+    "icon.png": {
+      "sha256": "1b5e2b68ac6491a5840dd264469346971aea15549c1791c447915e3b15fd02d0",
+      "exact": true
+    },
+    "index.html": {
+      "sha256": "cc98ef8a5a49c433ae2ac636bac8659a7aad3eadf951e1e1f196e542902a927d",
+      "exact": false
+    },
+    "large.png": {
+      "sha256": "9b619f71c9464af17ddb65c80ae12268083435217446d64db115568ff12f093c",
+      "exact": true
+    },
+    "notices.txt": {
+      "sha256": "6d5d7b02712a9c66c00ec53888aaf11c33103306aa4058907708547f221c71cc",
+      "exact": true
+    },
+    "share.png": {
+      "sha256": "0a585526a24f7e15697a29c50c6083b32e105643755b6cb31f0131b66d7fa71a",
+      "exact": true
+    },
+    "touch.png": {
+      "sha256": "37d37a311d90fbddb2001a2180a8795a0001350caea672a247aa7afe5be740fc",
+      "exact": true
+    },
+    "assets/english.js": {
+      "sha256": "841915e930bb1927067cadee3ebc500611c4e93ff0ce48240a9b1f2cd8fd1ad1",
+      "exact": true
+    },
+    "assets/example.pdf": {
+      "sha256": "1a501a9e5d447aa601a71344c96b9f0a4b86bdce55737a24dbf90d6c41a5a8d7",
+      "exact": true
+    },
+    "assets/index-CcGHg49b.js": {
+      "sha256": "b9dbc40c316c2d6e573dd9db49aed6e7b1637c4c0f749348df70b9694fa5322e",
+      "exact": true
+    },
+    "assets/index-ydHdj6ro.css": {
+      "sha256": "d3218b50bc4ae0ecb94845bda625db3c3d2a26bc9ce6f0692d98d6caabf5d745",
+      "exact": true
+    },
+    "assets/inter-latin-wght-normal-B-_oQOMI.woff2": {
+      "sha256": "7607354f1c7c3affaa83d5efbc70b35528d5f4a9d2976f5537c21a5ffc9caa90",
+      "exact": true
+    },
+    "assets/language-core.js": {
+      "sha256": "eef5f8b2f8e20e150680b20adaec4a60babafee3adbe8a94583c81fee46e8680",
+      "exact": true
+    },
+    "assets/pages.js": {
+      "sha256": "b4c8353ded0d88d2e2009574a29eb4e0c3ff7e942ecdf51ef5f71566a9667f31",
+      "exact": true
+    },
+    "assets/read-document-Cx6c1mWu.js": {
+      "sha256": "6921b2f97220844dd639a028dc68f43d347591bd240c40dbd59a02fa4b21896a",
+      "exact": true
+    },
+    "assets/reader.js": {
+      "sha256": "87b315f443ebde87ad2636f9de265fb8f3e6c208e57bf2f69521b22e4272f23b",
+      "exact": true
+    },
+    "assets/source-serif-4-latin-standard-normal-BpEBLj1O.woff2": {
+      "sha256": "f2ea9c12d2fe9bd3a9589b02ad2c0909da88f30938c91adc838c4f4098f9f9e0",
+      "exact": true
+    }
+  }
+}
