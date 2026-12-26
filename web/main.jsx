@@ -272,6 +272,7 @@ function App() {
         <strong>Lex 4i</strong>
         <b>by Barros</b>
         <span>Legal evidence workstation</span>
+        <input type="checkbox" role="switch" class="sf-mode" title="Toggle color theme" aria-label="Alternate color theme" />
         <WorkspaceLink />
       </header>
       <div className="bar">

@@ -1,8 +1,16 @@
 # Lex 4i
 
+[![Lex 4i v0.2.0-rc.2](docs/surface/release.svg)](https://github.com/Apotheosys1982/lex-4i/releases/tag/v0.2.0-rc.2) · [**Open the live workspace**](https://barros-lex-4i.netlify.app/) · [Mobile view](docs/surface/mobile.webp) · [Verification](docs/surface/BLACKBOX.json)
+
+Move from a source record to its timeline and compare it with a draft. Surface navigation and theme controls keep the document typography intact.
+
+![Lex 4i public view](docs/surface/desktop.webp)
+
+Use synthetic or redacted material. Private access stays disabled in the public workspace. No legal submissions.
+
 [![Open sandbox](docs/badges/start.svg)](https://barros-lex-4i.netlify.app/) [![Read architecture](docs/badges/design.svg)](ARCHITECTURE.md) [![Verify recovery](docs/badges/restore.svg)](RECOVERY.md)
 
-[**Try the live workstation**](https://barros-lex-4i.netlify.app/) · [v0.2.0-rc.1](https://github.com/Apotheosys1982/lex-4i/releases/tag/v0.2.0-rc.1) · [Evaluation guide](docs/REVIEW.md) · [Verification](BLACKBOX.md) · [Changes](CHANGELOG.md)
+[**Try the live workstation**](https://barros-lex-4i.netlify.app/) · [v0.2.0-rc.2](https://github.com/Apotheosys1982/lex-4i/releases/tag/v0.2.0-rc.2) · [Evaluation guide](docs/REVIEW.md) · [Verification](BLACKBOX.md) · [Changes](CHANGELOG.md)
 
 Lex 4i helps a reviewer trace a draft back to the records it cites. The name draws on *lex fori*. The workflow keeps the forum, source and human decision visible at each step.
 

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "lex-4i"
-version = "0.2.0rc1"
+version = "0.2.0rc2"
 description = "AI-assisted legal-ops harness for matter intake, evidence indexing, issue mapping, drafting review, and receipt-backed workflow artifacts."
 readme = "README.md"
 requires-python = ">=3.10"

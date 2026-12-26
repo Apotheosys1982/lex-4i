@@ -1,3 +1,9 @@
+## Lex 4i v0.2.0-rc.2 · Surface verification
+
+[Open the verification record](docs/surface/BLACKBOX.json). Node and Python regressions, browser intake with an independent raster challenge and review. Use synthetic or redacted material. Private access stays disabled in the public workspace. No legal submissions.
+
+The earlier records below retain their original scope.
+
 # Verification · 0.2.0-rc.1
 
 [Machine receipt](docs/proof/acceptance.json) · [35 requirements](docs/requirements.json) · [Gateway](docs/proof/gateway.json) · [Live browser](docs/proof/live.txt) · [Deploy integrity](docs/proof/netlify.json)

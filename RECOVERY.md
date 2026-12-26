@@ -1,3 +1,7 @@
+## Recover the Surface edition v0.2.0-rc.2
+
+Check out tag `v0.2.0-rc.2` in a separate clone of [the repository](https://github.com/Apotheosys1982/lex-4i). Compare the tracked file hashes with the release inventory before following the installation guide. The release delta bundle needs public parent `c1eeda7c08a6113e8812f4bb0c82709bf8510bcf`. Verify with `git bundle verify` inside a clone containing the parent. Keep previous releases and personal state separate. Use synthetic or redacted material. Private access stays disabled in the public workspace. No legal submissions.
+
 # Independent reconstruction
 
 Verify the release checksums against an independent release record, run git bundle verify from a repository and clone the bundle with git clone -b main lex-4i.bundle fresh. Check the tag, git fsck --full and [installation](INSTALLATION.md). Keep a copy of the prior editable inputs and approved template. Restore a vault from its own separately protected backup. Never substitute public fixtures for missing business records. No credentials are part of the source bundle.

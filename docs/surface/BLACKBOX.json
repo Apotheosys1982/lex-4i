@@ -1,0 +1,38 @@
+{
+  "work": "BRS-SURFACE-ROLLOUT-002",
+  "product": "Lex 4i",
+  "version": "v0.2.0-rc.2",
+  "upstream": "c1eeda7c08a6113e8812f4bb0c82709bf8510bcf",
+  "surface": "cded9061060dd1646ea1ddb68174a91eb2a36584",
+  "url": "https://barros-lex-4i.netlify.app/",
+  "netlify": "6b3044d340f229947206ee5b",
+  "verifiedFiles": 26,
+  "method": "Fresh Chrome contexts, service workers blocked, original Netlify production paths and byte inventory compared by file SHA-1. Screenshot digests use SHA-256.",
+  "publicChecks": {
+    "desktop": {
+      "actions": [
+        "theme keyboard toggle and return",
+        "source register and chronology"
+      ],
+      "widthChecks": 8,
+      "chrome": "159.0.8154.113",
+      "screenshot": "67d6858a758b82d8aaa0233817b857f8cc14208dc81b384c61865a779f7afaab"
+    },
+    "mobile": {
+      "actions": [
+        "theme keyboard toggle and return",
+        "source register and chronology"
+      ],
+      "widthChecks": 8,
+      "chrome": "159.0.8154.113",
+      "screenshot": "98b8ce73a09557ef800092255fd3c1cae7c34b912c1846330d0f2c57cb0ad1a9"
+    }
+  },
+  "local": "Node and Python regressions, browser intake with an independent raster challenge and review.",
+  "boundaries": "Use synthetic or redacted material. Private access stays disabled in the public workspace. No legal submissions.",
+  "notExercised": [
+    "Physical iPhone",
+    "Existing device cache migration",
+    "Screen reader"
+  ]
+}

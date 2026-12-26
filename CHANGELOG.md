@@ -1,3 +1,9 @@
+## What’s new in Lex 4i v0.2.0-rc.2
+
+Move from a source record to its timeline and compare it with a draft. Surface navigation and theme controls keep the document typography intact.
+
+Use synthetic or redacted material. Private access stays disabled in the public workspace. No legal submissions.
+
 # Release history
 
 ## 0.2.0-rc.1 · December 24, 2026

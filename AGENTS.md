@@ -1,3 +1,7 @@
+## Surface edition · v0.2.0-rc.2
+
+Read [BARROS Surface v0.1.0](https://github.com/Apotheosys1982/barros-surface/tree/v0.1.0) and its adoption guide before changing shared styles. Keep the product workflow and access boundaries. Check keyboard theme switching, layout at 320 through 1440 pixels, production links, screenshots and [behavior](docs/surface/BLACKBOX.json) after updates. Use synthetic or redacted material. Private access stays disabled in the public workspace. No legal submissions. BRS-SURFACE-ROLLOUT-002 covers this edition only. Earlier instructions retain their historical scope.
+
 # Lex 4i maintenance
 
 Preserve the original structured Markdown CLI and its eight tests. Read CONTRACT, SECURITY, docs/requirements.json and LEDGER before modifying behavior. Only synthetic inputs belong here. Do not commit user uploads, OCR, private workspaces, provider destinations, credentials, agent traces, downloaded government originals or unreviewed exports. Inspect generated assets as well as code.
