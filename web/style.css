@@ -673,7 +673,7 @@ header b,header span,.bar span{color:var(--sf-muted);font-size:13px}
 header svg,nav svg{color:var(--teal)}
 header .sf-mode{margin-left:auto}
 header .workspace-link{margin-left:0;color:var(--sf-muted)}
-header .workspace-link button:disabled{color:var(--sf-muted);border-color:var(--rule);opacity:1;background:var(--sf-canvas)}
+header .workspace-link button:disabled{color:#595959;border-color:var(--rule);opacity:1;background:var(--sf-canvas)}
 button,.pick,select,input,textarea{border-radius:var(--sf-control);border-color:var(--sf-line)}
 button.fill,.pick{background:var(--sf-solid);color:var(--sf-on-solid);border-color:transparent}
 select,input:not([type=checkbox]),textarea{background:var(--sf-paper);color:var(--sf-ink)}
@@ -695,3 +695,4 @@ article textarea{font:17px/1.55 "Source Serif 4 Variable",Georgia,serif}
 @media(min-width:1101px){main{grid-template-columns:minmax(175px,14vw) minmax(0,1.08fr) minmax(0,1fr);padding:0 1.7vw 0 0;gap:1.65vw}nav{border-right:1px solid var(--rule);padding-inline:12px}article,aside{margin:26px 0}}
 @media(max-width:1100px){nav{padding:8px;border-radius:var(--sf-r);overflow:auto}}
 @media(max-width:760px){header{gap:6px;min-height:60px}header strong{font-size:21px}.workspace-link button{font-size:11px}.stats{padding:13px 4px}aside{padding:10px}.list{padding-inline:8px}article{margin-bottom:20px}.bar{gap:6px;min-height:58px}.bar input,.bar button,.bar select{font-size:12px}}
+:root:has(.sf-mode:checked) header .workspace-link button:disabled{color:#bcbcbc}
