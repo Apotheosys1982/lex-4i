@@ -8,7 +8,7 @@ Move from a source record to its timeline and compare it with a draft. Surface n
 
 Use synthetic or redacted material. Private access stays disabled in the public workspace. No legal submissions.
 
-[![Open sandbox](docs/badges/start.svg)](https://barros-lex-4i.netlify.app/) [![Read architecture](docs/badges/design.svg)](ARCHITECTURE.md) [![Verify recovery](docs/badges/restore.svg)](RECOVERY.md)
+<a href="https://barros-lex-4i.netlify.app/"><img alt="Open sandbox" src="docs/badges/start.svg"></a> <a href="ARCHITECTURE.md"><img alt="Read architecture" src="docs/badges/design.svg"></a> <a href="RECOVERY.md"><img alt="Verify recovery" src="docs/badges/restore.svg"></a>
 
 [**Try the live workstation**](https://barros-lex-4i.netlify.app/) · [v0.2.0-rc.2](https://github.com/Apotheosys1982/lex-4i/releases/tag/v0.2.0-rc.2) · [Evaluation guide](docs/REVIEW.md) · [Verification](BLACKBOX.md) · [Changes](CHANGELOG.md)
 
