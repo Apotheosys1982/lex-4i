@@ -45,3 +45,9 @@ python3 -m lex_4i.cli run sample_matter --out outputs/sample_run
 This candidate supports human review. It provides document tools, not legal advice. It cannot sign, send, file or decide a matter. Only deterministic coordination has been exercised. Physical-device acceptance and production clearance are outstanding.
 
 John P. Barros III · BARROS. The [MIT grant](LICENSE) for Lex does not extend to [separately owned components](DEPENDENCIES.md).
+
+## Public presentation
+
+[Open Lex 4i](https://barros-lex-4i.netlify.app/) · [Install identity and release notes](presentation/RELEASE.md)
+
+[![Public preview for Lex 4i](presentation/files/barros-card-e4db3fcde2.jpg)](https://barros-lex-4i.netlify.app/)

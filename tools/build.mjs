@@ -83,3 +83,5 @@ put(
   Cache-Control: public, max-age=3600
 `,
 );
+import presentPublicIdentity from "../presentation/install.mjs";
+presentPublicIdentity("dist");

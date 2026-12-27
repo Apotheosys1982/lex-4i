@@ -11,3 +11,7 @@ Read the Engineering Intervention Ledger skill EIL-FUNCTIONAL-INTEGRITY-001 and 
 Keep disabled public navigation disabled until the owner explicitly changes that instruction. Build against checksum-pinned owner packages. The public site may process synthetic inputs in memory only. Never add telemetry, credentials, external processing, or protected operations there. No filings, external messages or operative signatures.
 
 Changes to Gateway authentication, ClaimsForge recognition, CCR planning or ledger policy belong upstream. Preserve original licenses. No reauthorization of third parties is implied. Test on an isolated installation and verify the exact deployed artifacts before updating status.
+
+## Public presentation
+
+Apply the [Surface v0.1.0 presentation gate](https://github.com/Apotheosys1982/barros-surface/blob/main/PRESENTATION.md) before closing any public release. Verify the linked demo, desktop and mobile task, installed identity, server-delivered social preview and GitHub presentation. Run the Surface negative controls and compare live bytes against the approved build. Preserve runtime ownership and private boundaries.

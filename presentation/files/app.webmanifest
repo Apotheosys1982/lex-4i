@@ -1,0 +1,30 @@
+{
+  "name": "BARROS Lex 4i",
+  "short_name": "Lex 4i",
+  "id": "/",
+  "scope": "/",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#0B513B",
+  "background_color": "#F5F7F4",
+  "icons": [
+    {
+      "src": "https://barros-lex-4i.netlify.app/barros-192-68fbc0ff33.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://barros-lex-4i.netlify.app/barros-512-d891c40150.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://barros-lex-4i.netlify.app/barros-512-d891c40150.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
